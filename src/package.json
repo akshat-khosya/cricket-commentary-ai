@@ -1,0 +1,85 @@
+{
+  "name": "cricket-commentary-enterprise",
+  "version": "2.0.0",
+  "description": "Enterprise-grade cricket commentary generation system with clean architecture",
+  "main": "src/interface/cli/index.js",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node src/interface/cli/index.js",
+    "dev": "NODE_ENV=development node src/interface/cli/index.js",
+    "prod": "NODE_ENV=production node src/interface/cli/index.js",
+    "test": "jest",
+    "test:unit": "jest src/tests/unit",
+    "test:integration": "jest src/tests/integration", 
+    "test:e2e": "jest src/tests/e2e",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "format": "prettier --write src/",
+    "health": "node src/interface/cli/health.js",
+    "config:validate": "node src/interface/config/validate.js"
+  },
+  "keywords": [
+    "cricket",
+    "commentary", 
+    "ai",
+    "sports",
+    "audio",
+    "enterprise",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^6.2.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "openai": "^5.12.2",
+    "portkey-ai": "^1.10.1",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "supertest": "^6.0.0",
+    "nock": "^13.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/tests/**",
+      "!src/**/*.test.js"
+    ],
+    "testMatch": [
+      "src/tests/**/*.test.js"
+    ]
+  },
+  "eslintConfig": {
+    "env": {
+      "node": true,
+      "es2021": true,
+      "jest": true
+    },
+    "extends": [
+      "eslint:recommended"
+    ],
+    "rules": {
+      "no-console": "warn",
+      "no-unused-vars": "error",
+      "prefer-const": "error",
+      "no-var": "error"
+    }
+  },
+  "prettier": {
+    "semi": true,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "printWidth": 100,
+    "tabWidth": 2
+  }
+}

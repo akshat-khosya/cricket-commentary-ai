@@ -1,0 +1,128 @@
+### Node.js / JavaScript ###
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Instrumented libs & coverage
+lib-cov
+coverage/
+.nyc_output/
+*.lcov
+
+# Build artifacts
+build/
+build/Release/
+dist/
+
+# Caches
+.cache/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.parcel-cache/
+.rollup.cache
+.fusebox/
+.turbo/
+.vite/
+.astro/
+.svelte-kit/
+
+# Framework outputs
+.next/
+out/
+.nuxt/
+.vuepress/dist/
+storybook-static/
+
+# Package managers / PnP
+.pnp.*
+.pnpm-debug.log*
+.npm/
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# REPL history
+.node_repl_history
+
+# NPM package archives
+*.tgz
+
+# Databases / local data
+*.sqlite
+*.sqlite3
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Trashes
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+### Project-specific ###
+
+# Generated media and outputs
+output/
+
+# Ignore all audio assets except metadata JSON
+audio/**
+!audio/audio_metadata.json
+audio01/
+audio02/
+audio03/
+audio04/
+
+# Claude Code
+.claude/
+
+# Credentials and secrets
+credentials/
+*.key
+*.pem
+*.p12
+*.crt
+
+

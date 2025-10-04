@@ -1,0 +1,26 @@
+{
+  "name": "cricketcommentary",
+  "version": "1.0.0",
+  "main": "cricket_commentary.js",
+  "scripts": {
+    "start": "node cli.js live",
+    "fresh": "node cli.js fresh",
+    "live": "node cli.js live",
+    "live-new": "node realtime_live_commentary.js",
+    "commentary": "node professional_cricket_commentary.js",
+    "legacy": "node cricket_commentary_advanced.js",
+    "test": "node test_system.js",
+    "test-api": "node test_api.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^6.2.0",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "openai": "^5.12.2",
+    "portkey-ai": "^1.10.1"
+  }
+}
